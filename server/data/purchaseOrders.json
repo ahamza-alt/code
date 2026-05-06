@@ -1,0 +1,79 @@
+[
+  {
+    "id": "PO-1778033089548-614",
+    "supplier": "Traffic Electrical Supplies",
+    "job_id": "J-1777973057552-574",
+    "job_number": "J-1003",
+    "site": "test",
+    "description": "1 m CIV-CON-010 - 1x63 DIA Conduits - Open Cut (Dirt or Footpath)",
+    "value": 90,
+    "status": "Awaiting delivery",
+    "notes": "",
+    "material_ids": [
+      "M-1777973057555-53"
+    ],
+    "created_at": "2026-05-06T02:04:49.544Z",
+    "updated_at": "2026-05-06T02:04:49.548Z"
+  },
+  {
+    "id": "PO-1778033062837-73",
+    "supplier": "Traffic Electrical Supplies",
+    "job_id": "J-1777973057552-574",
+    "job_number": "J-1003",
+    "site": "test",
+    "description": "1 m CIV-CON-006 - 1x125 DIA HD Orange Conduit; 1 m CIV-CON-003 - 1x100 DIA Conduit - Open Cut (Dirt or Footpath); 1 ea CIV-CON-001 - 100mm DIA Bends Orange",
+    "value": 129.6,
+    "status": "Draft",
+    "notes": "",
+    "material_ids": [
+      "M-1777973057555-464",
+      "M-1777973057555-652",
+      "M-1777973057555-49"
+    ],
+    "created_at": "2026-05-06T02:04:22.833Z",
+    "updated_at": "2026-05-06T02:04:22.837Z"
+  },
+  {
+    "id": "PO-1778033044446-606",
+    "supplier": "Civil Supply Co",
+    "job_id": "J-1777973057552-574",
+    "job_number": "J-1003",
+    "site": "test",
+    "description": "1 m CIV-CON-003 - 1x100 DIA Conduit - Open Cut (Dirt or Footpath); 1 ea CIV-CON-002 - 100mm Sigots",
+    "value": 96,
+    "status": "Draft",
+    "notes": "",
+    "material_ids": [
+      "M-1777973057555-652",
+      "M-1777973057555-128"
+    ],
+    "created_at": "2026-05-06T02:04:04.442Z",
+    "updated_at": "2026-05-06T02:04:04.446Z"
+  },
+  {
+    "id": "PO-BROWN-001",
+    "supplier": "Civil Supply Co",
+    "job_id": "J-1777874804193-596",
+    "description": "Cable haul consumables and pit hardware",
+    "value": 9200,
+    "status": "Draft",
+    "updated_at": "2026-05-05T09:00:00.000Z"
+  },
+  {
+    "id": "PO-SMITH-001",
+    "supplier": "Civil Supply Co",
+    "job_id": "J-DEMO-SMITH",
+    "description": "Concrete, conduit and civil consumables",
+    "value": 18450,
+    "status": "Issued",
+    "updated_at": "2026-05-05T09:00:00.000Z"
+  },
+  {
+    "id": "PO1",
+    "supplier": "Civil Supply Co",
+    "job_id": "J-1001",
+    "description": "Concrete and conduit",
+    "value": 8500,
+    "status": "Draft"
+  }
+]

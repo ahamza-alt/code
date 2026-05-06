@@ -1,0 +1,58 @@
+[
+  {
+    "id": "J-1777973144069-319",
+    "job_number": "J-1004",
+    "quote_id": "Q-1777563094441-59",
+    "main_po_number": "PO345",
+    "client": "",
+    "site": "",
+    "status": "Planned",
+    "current_phase": "Pre Install",
+    "manager": "Unassigned",
+    "progress": 0,
+    "quote_value": 656.1600000000001,
+    "created_at": "2026-05-05T09:25:44.069Z"
+  },
+  {
+    "id": "J-1777973057552-574",
+    "job_number": "J-1003",
+    "quote_id": "Q-1777972739640-271",
+    "main_po_number": "PO340",
+    "client": "test",
+    "site": "test",
+    "status": "Planned",
+    "current_phase": "Pre Install",
+    "manager": "Unassigned",
+    "progress": 0,
+    "quote_value": 537.5999999999999,
+    "created_at": "2026-05-05T09:24:17.553Z"
+  },
+  {
+    "id": "J-DEMO-SMITH",
+    "job_number": "J-1001",
+    "quote_id": "Q-1001",
+    "main_po_number": "PO-1001",
+    "client": "Metro Civil Group",
+    "site": "Smith St Intersection Upgrade",
+    "status": "Active",
+    "current_phase": "Civil Works",
+    "manager": "Ahmed Hamza",
+    "progress": 40,
+    "quote_value": 60877.35999999999,
+    "created_at": "2026-05-01T00:00:00.000Z"
+  },
+  {
+    "id": "J-1777874804193-596",
+    "job_number": "J-1002",
+    "quote_id": "Q-1002",
+    "main_po_number": "PO-1002",
+    "client": "EastGrid Services",
+    "site": "Brown Rd Signal Upgrade",
+    "status": "Active",
+    "current_phase": "Electrical Works",
+    "manager": "Ahmed Hamza",
+    "progress": 25,
+    "quote_value": 35550,
+    "created_at": "2026-05-04T06:06:44.193Z"
+  }
+]

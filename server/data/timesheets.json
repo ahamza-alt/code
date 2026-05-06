@@ -1,0 +1,46 @@
+[
+  {
+    "id": "TS-BROWN-002",
+    "staff": "Anthony Kelly",
+    "staff_code": "AK",
+    "job_id": "J-1777874804193-596",
+    "site": "Brown Rd Signal Upgrade",
+    "day": "Wed",
+    "date": "2025-05-21",
+    "hours": 8,
+    "status": "Draft"
+  },
+  {
+    "id": "TS-BROWN-001",
+    "staff": "Andrija Ivanovic",
+    "staff_code": "AI",
+    "job_id": "J-1777874804193-596",
+    "site": "Brown Rd Signal Upgrade",
+    "day": "Tue",
+    "date": "2025-05-20",
+    "hours": 8,
+    "status": "Draft"
+  },
+  {
+    "id": "TS-SMITH-002",
+    "staff": "Brad Maxwell",
+    "staff_code": "BM",
+    "job_id": "J-DEMO-SMITH",
+    "site": "Smith St Intersection Upgrade",
+    "day": "Tue",
+    "date": "2025-05-20",
+    "hours": 8,
+    "status": "Approved"
+  },
+  {
+    "id": "TS-SMITH-001",
+    "staff": "Abdulhalim Zakaria",
+    "staff_code": "AZ",
+    "job_id": "J-DEMO-SMITH",
+    "site": "Smith St Intersection Upgrade",
+    "day": "Mon",
+    "date": "2025-05-19",
+    "hours": 8,
+    "status": "Approved"
+  }
+]

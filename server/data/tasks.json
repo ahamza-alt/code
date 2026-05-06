@@ -1,0 +1,224 @@
+[
+  {
+    "id": "T-1777973404157-246",
+    "job_id": "J-1777973144069-319",
+    "phase": "Pre Install",
+    "name": "CIV-CON-006 - 1x125 DIA HD Orange Conduit",
+    "status": "Planned",
+    "source": "material:M-1777973144070-173",
+    "updated_at": "2026-05-05T09:30:04.158Z"
+  },
+  {
+    "id": "T-1777973174500-229",
+    "job_id": "J-1777973144069-319",
+    "phase": "Pre Install",
+    "name": "CIV-CON-008 - 1x63 DIA Conduit - Open Cut (Dirt or Footpath)",
+    "status": "Planned",
+    "source": "material:M-1777973144070-647",
+    "updated_at": "2026-05-05T09:26:14.500Z"
+  },
+  {
+    "id": "T-1777973144070-321",
+    "job_id": "J-1777973144069-319",
+    "phase": "Pre Install",
+    "name": "CIV-CON-007 - 1X50 DIA",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973144070-553",
+    "job_id": "J-1777973144069-319",
+    "phase": "Pre Install",
+    "name": "CIV-CON-006 - 1X125 DI",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973144070-526",
+    "job_id": "J-1777973144069-319",
+    "phase": "Pre Install",
+    "name": "CIV-CON-005 - 1X100 DI",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973144070-807",
+    "job_id": "J-1777973144069-319",
+    "phase": "Pre Install",
+    "name": "CIV-CON-008 - 1X63 DIA",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973144070-94",
+    "job_id": "J-1777973144069-319",
+    "phase": "Pre Install",
+    "name": "TASK",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973057554-290",
+    "job_id": "J-1777973057552-574",
+    "phase": "Pre Install",
+    "name": "CIV-CON-010 - 1X63 DIA",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973057554-427",
+    "job_id": "J-1777973057552-574",
+    "phase": "Pre Install",
+    "name": "CIV-CON-010 - 1X63 DIA",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973057554-803",
+    "job_id": "J-1777973057552-574",
+    "phase": "Pre Install",
+    "name": "CIV-CON-006 - 1X125 DI",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973057554-682",
+    "job_id": "J-1777973057552-574",
+    "phase": "Pre Install",
+    "name": "CIV-CON-003 - 1X100 DI",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973057554-106",
+    "job_id": "J-1777973057552-574",
+    "phase": "Pre Install",
+    "name": "CIV-CON-002 - 100MM SI",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973057554-944",
+    "job_id": "J-1777973057552-574",
+    "phase": "Pre Install",
+    "name": "CIV-CON-001 - 100MM DI",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777973057554-15",
+    "job_id": "J-1777973057552-574",
+    "phase": "Pre Install",
+    "name": "CIV-CIV-001 - DIAL BEF",
+    "status": "Planned"
+  },
+  {
+    "id": "T-BROWN-003",
+    "job_id": "J-1777874804193-596",
+    "phase": "Electrical Works",
+    "name": "Testing and commissioning",
+    "status": "Planned",
+    "due_date": "2025-05-21"
+  },
+  {
+    "id": "T-BROWN-002",
+    "job_id": "J-1777874804193-596",
+    "phase": "Electrical Works",
+    "name": "Pit connections",
+    "status": "Planned",
+    "due_date": "2025-05-20"
+  },
+  {
+    "id": "T-BROWN-001",
+    "job_id": "J-1777874804193-596",
+    "phase": "Electrical Works",
+    "name": "Cable haul",
+    "status": "In Progress",
+    "due_date": "2025-05-19"
+  },
+  {
+    "id": "T-SMITH-003",
+    "job_id": "J-DEMO-SMITH",
+    "phase": "Civil Works",
+    "name": "Conduit installation",
+    "status": "Planned",
+    "due_date": "2025-05-21"
+  },
+  {
+    "id": "T-SMITH-002",
+    "job_id": "J-DEMO-SMITH",
+    "phase": "Civil Works",
+    "name": "Trenching and backfill",
+    "status": "In Progress",
+    "due_date": "2025-05-20"
+  },
+  {
+    "id": "T-SMITH-001",
+    "job_id": "J-DEMO-SMITH",
+    "phase": "Civil Works",
+    "name": "C2 / 2B Footings",
+    "status": "Completed",
+    "due_date": "2025-05-19"
+  },
+  {
+    "id": "T-1777874804195-352",
+    "job_id": "J-1777874804193-596",
+    "phase": "Pre Install",
+    "name": "PIT CONNECTIONS",
+    "status": "In Progress",
+    "due_date": "2025-05-20"
+  },
+  {
+    "id": "T-1777874804195-898",
+    "job_id": "J-1777874804193-596",
+    "phase": "Pre Install",
+    "name": "CABLE HAUL",
+    "status": "Planned",
+    "due_date": "2025-05-21"
+  },
+  {
+    "id": "T-1777563096206-754",
+    "job_id": "J-1777563096205-848",
+    "phase": "Pre Install",
+    "name": "CIV-CON-007 - 1X50 DIA",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777563096206-167",
+    "job_id": "J-1777563096205-848",
+    "phase": "Pre Install",
+    "name": "CIV-CON-006 - 1X125 DI",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777563096206-552",
+    "job_id": "J-1777563096205-848",
+    "phase": "Pre Install",
+    "name": "CIV-CON-005 - 1X100 DI",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777563096206-799",
+    "job_id": "J-1777563096205-848",
+    "phase": "Pre Install",
+    "name": "CIV-CON-008 - 1X63 DIA",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1777563096206-873",
+    "job_id": "J-1777563096205-848",
+    "phase": "Pre Install",
+    "name": "TASK",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1001",
+    "job_id": "J-DEMO-SMITH",
+    "phase": "Civil Works",
+    "name": "C2 / 2B FTG",
+    "status": "In Progress"
+  },
+  {
+    "id": "T-1002",
+    "job_id": "J-DEMO-SMITH",
+    "phase": "Civil Works",
+    "name": "TRENCH",
+    "status": "Planned"
+  },
+  {
+    "id": "T-1003",
+    "job_id": "J-1002",
+    "phase": "Electrical Works",
+    "name": "CBL HAUL",
+    "status": "Planned"
+  }
+]

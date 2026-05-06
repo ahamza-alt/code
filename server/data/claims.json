@@ -1,0 +1,18 @@
+[
+  {
+    "id": "CLM-BROWN-001",
+    "job_id": "J-1777874804193-596",
+    "description": "Claim 01 - electrical mobilisation",
+    "value": 7200,
+    "status": "Draft",
+    "date": "2025-05-22"
+  },
+  {
+    "id": "CLM-SMITH-001",
+    "job_id": "J-DEMO-SMITH",
+    "description": "Claim 01 - civil works progress",
+    "value": 18500,
+    "status": "Submitted",
+    "date": "2025-05-22"
+  }
+]

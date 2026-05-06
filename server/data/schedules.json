@@ -1,0 +1,151 @@
+[
+  {
+    "id": "SCH-1778040303903-665",
+    "job_id": "J-1777874804193-596",
+    "job_number": "J-1002",
+    "site": "Brown Rd Signal Upgrade",
+    "client": "EastGrid Services",
+    "task": "Testing and commissioning",
+    "activity_source": "task:T-BROWN-003",
+    "date": "2025-05-19",
+    "day": "Mon",
+    "status": "Confirmed",
+    "staff": [
+      "AZ",
+      "DE"
+    ],
+    "assets": [
+      "HCV012",
+      "PL011",
+      "HCV010"
+    ],
+    "crew_id": "C1",
+    "crew_name": "Civil Crew A",
+    "pm": "",
+    "ss": "",
+    "created_at": "2026-05-06T04:05:03.900Z",
+    "updated_at": "2026-05-06T04:06:27.870Z"
+  },
+  {
+    "id": "SCH-1778037967605-407",
+    "job_id": "J-1777973057552-574",
+    "job_number": "J-1003",
+    "site": "test",
+    "client": "test",
+    "task": "CIV-CON-010 - 1X63 DIA",
+    "activity_source": "task:T-1777973057554-290",
+    "date": "2025-05-20",
+    "day": "Tue",
+    "status": "Planned",
+    "staff": [
+      "AZ",
+      "BM",
+      "DE"
+    ],
+    "assets": [
+      "HCV015",
+      "HCV010"
+    ],
+    "crew_id": "C1",
+    "crew_name": "Civil Crew A",
+    "pm": "",
+    "ss": "",
+    "created_at": "2026-05-06T03:26:07.485Z",
+    "updated_at": "2026-05-06T04:06:36.901Z"
+  },
+  {
+    "id": "SCH-1777973510462-340",
+    "job_id": "J-1777874804193-596",
+    "job_number": "J-1002",
+    "site": "Brown Rd Signal Upgrade",
+    "client": "EastGrid Services",
+    "task": "Testing and commissioning",
+    "activity_source": "task:T-BROWN-003",
+    "date": "2025-05-23",
+    "day": "Fri",
+    "status": "Planned",
+    "staff": [],
+    "assets": [],
+    "crew_id": "",
+    "crew_name": "",
+    "pm": "",
+    "ss": "",
+    "created_at": "2026-05-05T09:31:50.454Z",
+    "updated_at": "2026-05-05T09:31:50.462Z"
+  },
+  {
+    "id": "SCH-1777973475921-302",
+    "job_id": "J-1777973144069-319",
+    "job_number": "J-1004",
+    "site": "",
+    "client": "",
+    "task": "CIV-CON-006 - 1X125 DI",
+    "activity_source": "task:T-1777973144070-553",
+    "date": "2025-05-22",
+    "day": "Thu",
+    "status": "Planned",
+    "staff": [
+      "AZ",
+      "AK",
+      "DE",
+      "AI"
+    ],
+    "assets": [
+      "HCV013",
+      "PL014",
+      "PL011"
+    ],
+    "crew_id": "C-1777530518604-998",
+    "crew_name": "AMS TEST 3",
+    "pm": "AH",
+    "ss": "",
+    "created_at": "2026-05-05T09:31:15.910Z",
+    "updated_at": "2026-05-05T09:32:13.447Z"
+  },
+  {
+    "id": "SCH-1777972291483-6",
+    "job_id": "J-1777874804193-596",
+    "job_number": "J-1001",
+    "site": "Brown Rd Signal Upgrade",
+    "client": "EastGrid Services",
+    "task": "PIT CONNECTIONS",
+    "activity_source": "task:T-1777874804195-352",
+    "date": "2025-05-18",
+    "day": "Sun",
+    "status": "Planned",
+    "staff": [],
+    "assets": [],
+    "crew_id": "",
+    "crew_name": "",
+    "pm": "",
+    "ss": "",
+    "created_at": "2026-05-05T09:11:31.481Z",
+    "updated_at": "2026-05-05T09:11:31.483Z"
+  },
+  {
+    "id": "SCH-1777971766477-247",
+    "job_id": "J-1777874804193-596",
+    "job_number": "J-1001",
+    "site": "Brown Rd Signal Upgrade",
+    "client": "EastGrid Services",
+    "task": "PIT CONNECTIONS",
+    "activity_source": "task:T-1777874804195-352",
+    "date": "2025-05-18",
+    "day": "Sun",
+    "status": "Confirmed",
+    "staff": [
+      "AZ",
+      "AK",
+      "DE"
+    ],
+    "assets": [
+      "HCV010"
+    ],
+    "crew_id": "C-1777530518604-998",
+    "crew_name": "AMS TEST 3",
+    "pm": "",
+    "ss": "",
+    "created_at": "2026-05-05T09:02:46.475Z",
+    "updated_at": "2026-05-05T09:02:46.477Z"
+  }
+]

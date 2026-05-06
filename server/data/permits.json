@@ -1,0 +1,18 @@
+[
+  {
+    "id": "PER-BROWN-001",
+    "job_id": "J-1777874804193-596",
+    "permit": "Electrical isolation permit",
+    "type": "Network",
+    "status": "Required",
+    "expiry": "2025-06-30"
+  },
+  {
+    "id": "PER-SMITH-001",
+    "job_id": "J-DEMO-SMITH",
+    "permit": "Road opening permit",
+    "type": "Council",
+    "status": "Approved",
+    "expiry": "2025-06-30"
+  }
+]

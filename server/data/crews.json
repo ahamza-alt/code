@@ -1,0 +1,42 @@
+[
+  {
+    "id": "C-1777530518604-998",
+    "name": "AMS TEST 3",
+    "type": "Electrical",
+    "period": "2026-04-30 to 2026-04-30",
+    "start_date": "2026-04-30",
+    "end_date": "2026-04-30",
+    "job_id": "",
+    "site": "",
+    "members": [
+      "AZ",
+      "AK",
+      "DE"
+    ],
+    "updated_at": "2026-05-05T05:19:13.809Z"
+  },
+  {
+    "id": "C1",
+    "name": "Civil Crew A",
+    "type": "Civil",
+    "period": "This Week",
+    "site": "Smith St",
+    "members": [
+      "AZ",
+      "BM",
+      "DE"
+    ]
+  },
+  {
+    "id": "C2",
+    "name": "Electrical Crew B",
+    "type": "Electrical",
+    "period": "This Week",
+    "site": "Victoria Rd",
+    "members": [
+      "AI",
+      "AK",
+      "CC"
+    ]
+  }
+]

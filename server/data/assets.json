@@ -1,0 +1,158 @@
+[
+  {
+    "id": "A1",
+    "asset_code": "PL016",
+    "display_name": "Yanmar ViO80 Excavator",
+    "asset_type": "Plant",
+    "status": "Active",
+    "location": "Smith St",
+    "code": "PL016",
+    "name": "Yanmar ViO80 Excavator",
+    "type": "Plant",
+    "site": "Smith St",
+    "image": "/equipment/pl016.jpg",
+    "registration": "PL016",
+    "service": "Pre-start current. Next service pending entry.",
+    "documents": "",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-04",
+          "url": "/equipment/pl016.jpg",
+          "notes": "Primary asset image loaded."
+        }
+      ],
+      "audits": [
+        {
+          "title": "Pre-start checklist",
+          "date": "2026-05-04",
+          "status": "Current",
+          "notes": "Daily pre-start and inspection records attach here."
+        }
+      ],
+      "services": [
+        {
+          "title": "Service status",
+          "date": "2026-05-04",
+          "status": "Pre-start current. Next service pending entry.",
+          "notes": "Repairs, defects and scheduled service records."
+        }
+      ],
+      "rego": [
+        {
+          "title": "PL016",
+          "date": "",
+          "status": "Active",
+          "notes": "Registration, insurance and expiry details."
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A2",
+    "asset_code": "LCV030",
+    "display_name": "Mitsubishi Fuso615 - Tipper",
+    "asset_type": "Light Commercial Vehicle",
+    "status": "Active",
+    "location": "Smith St",
+    "code": "LCV030",
+    "name": "Mitsubishi Fuso615 - Tipper",
+    "type": "Light Commercial Vehicle",
+    "site": "Smith St",
+    "image": "/equipment/lcv030.jpg",
+    "registration": "LCV030",
+    "service": "Pre-start current. Next service pending entry.",
+    "documents": "",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-04",
+          "url": "/equipment/lcv030.jpg",
+          "notes": "Primary asset image loaded."
+        }
+      ],
+      "audits": [
+        {
+          "title": "Pre-start checklist",
+          "date": "2026-05-04",
+          "status": "Current",
+          "notes": "Daily pre-start and inspection records attach here."
+        }
+      ],
+      "services": [
+        {
+          "title": "Service status",
+          "date": "2026-05-04",
+          "status": "Pre-start current. Next service pending entry.",
+          "notes": "Repairs, defects and scheduled service records."
+        }
+      ],
+      "rego": [
+        {
+          "title": "LCV030",
+          "date": "",
+          "status": "Active",
+          "notes": "Registration, insurance and expiry details."
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  },
+  {
+    "id": "A3",
+    "asset_code": "PL017",
+    "display_name": "Komatsu SK714 Skidsteer",
+    "asset_type": "Plant",
+    "status": "Out of Service",
+    "location": "Workshop",
+    "code": "PL017",
+    "name": "Komatsu SK714 Skidsteer",
+    "type": "Plant",
+    "site": "Workshop",
+    "image": "/equipment/pl017.jpg",
+    "registration": "PL017",
+    "service": "Pre-start current. Next service pending entry.",
+    "documents": "",
+    "profile": {
+      "photos": [
+        {
+          "title": "Profile photo",
+          "date": "2026-05-04",
+          "url": "/equipment/pl017.jpg",
+          "notes": "Primary asset image loaded."
+        }
+      ],
+      "audits": [
+        {
+          "title": "Pre-start checklist",
+          "date": "2026-05-04",
+          "status": "Current",
+          "notes": "Daily pre-start and inspection records attach here."
+        }
+      ],
+      "services": [
+        {
+          "title": "Service status",
+          "date": "2026-05-04",
+          "status": "Pre-start current. Next service pending entry.",
+          "notes": "Repairs, defects and scheduled service records."
+        }
+      ],
+      "rego": [
+        {
+          "title": "PL017",
+          "date": "",
+          "status": "Active",
+          "notes": "Registration, insurance and expiry details."
+        }
+      ],
+      "documents": [],
+      "defects": []
+    }
+  }
+]
